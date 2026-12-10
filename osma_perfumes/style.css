@@ -1,0 +1,303 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    background-color: #EFF7FF;
+    color: #12365C;
+    font-family: 'Playfair Display';
+    a,ul,li,h1,h2,h3,h4,h5,p,div,button{
+        text-decoration: none;
+        list-style: none;
+        margin: 0px;
+        padding: 0px;
+        background-color: transparent;
+    }
+    button{
+        border: none;
+        cursor: pointer;
+    }
+}
+.spotlight{
+    width: 100%;
+    height: auto;
+}
+.spotlight img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    z-index: 3;
+    background-color: transparent;
+}
+.logo{
+    margin: 0px;
+    width: 150px;
+    object-fit: contain;
+    border-radius:20px ;
+    background-color: transparent;
+}
+.logo img{
+    width: 150.16px;
+    cursor: pointer;
+    border-radius:5px ;
+    background-color: transparent;
+}
+.search{
+    color: gray;
+}
+header {
+    position: absolute;
+    top: 4px;
+    width: 100%;
+    background-color: transparent;
+}
+.container{
+    padding: 25px 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+}
+.navbuttons{
+    background-color: transparent;
+}
+.navbuttons ul{
+    display: flex;
+    background-color: transparent;
+    align-items: center;
+    justify-content: space-between;
+    width: 550px;
+}
+.navbuttons ul li{
+    font-family: "Poppins";
+    color: #12365C;
+    font-weight: bold;
+}
+.searchcontainer{
+    background-color: #EFF7FF;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    height: 30px;
+    padding:10px 20px;
+    width: 200px;
+    justify-content: space-between;
+
+}
+.searchbar{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-family: 'Poppins';
+    font-size: 14px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: space-between;
+    top: 250px;
+    left: 100px;
+    height: 380px;
+    align-items: center;
+}
+.top{
+    font-family: 'Poppins';
+    font-size: 18px;
+    font-weight: 500;
+    word-spacing: 3px;
+}
+.brand_session{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+
+}
+.brand{
+   font-size:90px ;
+   font-weight: 200; 
+   letter-spacing: 5px;
+    line-height: 1;
+}
+.title{
+    font-size:25px;
+    font-weight: 100;
+    letter-spacing: 8px;
+
+}
+.text{
+    font-family:'Great vibes',cursive;
+    font-size: 38px;
+    font-weight: 400;
+    color: #12365C;
+    line-height: 1.3;
+    text-align: center;
+    line-break: auto;
+    width: 400px;
+}
+.btn{
+    background-color: #12365C;
+    color: #EFF7FF;
+    font-family: "Poppins";
+    font-size: 14px;
+    padding:10px 25px;
+    border-radius: 30px;
+}
+.fragrances {
+    width: 100%;
+    text-align: center;
+    padding: 100px 0px;
+    background-color: #A8D3F2;
+    margin-top: 100px;
+}
+.fragrances .title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #12365C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+}
+.fragrances > p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #12365C;
+    margin: 5px 0 25px;
+}
+.fragrances_flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.fragrance {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+.fragrance img {
+    width: 100%;
+    height: 210px;
+    object-fit:cover ;
+}
+.fragrance p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    color: #12365C;
+    margin: 8px 0 12px;
+}
+.btn_fragrance {
+    background-color: transparent;
+    color: #12365C;
+    border: 1px solid #12365C;
+    border-radius: 25px;
+    padding: 9px 25px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+}
+.about{
+    position: relative;
+    margin-top: 100px;
+    width: 100%;
+    min-height: 800px;
+    background-color: #D9ECFC;
+    background-image: url(images/about.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.aboutdiv{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    justify-content: space-between;
+    top: 250px;
+    right: 300px;
+    height: 300px;
+    align-items: flex-start;
+    width: 490px;
+}
+.aboutdiv .text{
+    display: contents;
+    align-content: flex-start;
+}
+
+.footer {
+    background-color: #12365C;
+    padding: 50px 5% 20px;
+    min-height: 250px;
+    margin-top: 25px;
+}
+
+.footerdiv {
+    width: 100%;
+}
+
+.footernav {
+    display: flex;
+    align-items: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #D9ECFC;
+    gap: 100px;
+}
+
+.footerlogo {
+    width: 150px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.footerlinks {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 380px;
+    padding-left: 50px;
+    border-left: 1px solid #D9ECFC;
+}
+
+.footerlinks ul {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.footerlinks ul li a {
+    color: #EFF7FF;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.social {
+    display: flex;
+    gap: 30px;
+}
+
+.social div {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #EFF7FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social i {
+    color: #12365C;
+    font-size: 18px;
+}
+
+.copyright {
+    color: #EFF7FF;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    padding-top: 20px;
+}
